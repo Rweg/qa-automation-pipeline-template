@@ -1,0 +1,33 @@
+# QA Automation Pipeline Template - Dependencies
+
+# Core
+python>=3.8
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Async/Concurrent
+concurrent-futures>=3.1.1; python_version < '3.2'
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+
+# Logging & Monitoring
+python-dotenv>=1.0.0
+
+# Validation
+jsonschema>=4.17.0
+cerberus>=1.3.0
+
+# Code Quality
+black>=23.3.0
+flake8>=6.0.0
+mypy>=1.3.0
+
